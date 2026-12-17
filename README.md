@@ -1,4 +1,4 @@
-# Merhaba, ben Sama 👋
+![Sama Sarvi · Backend, LLM altyapısı ve otomasyon](assets/sama-profil.gif)
 
 Backend, LLM altyapısı ve otomasyon üzerine çalışıyorum. Yapay zekâ araçlarını günlük iş akışlarıma nasıl dahil edebileceğimi deniyor, tekrarlayan işleri otomatikleştirmenin yollarını araştırıyorum.
 
